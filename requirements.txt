@@ -1,0 +1,3 @@
+--extra-index-url https://pypi.private.example.com/simple/
+acme-internal-utils==1.0.0
+pytest==8.3.3
